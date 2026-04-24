@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+
+    body{background-image: url(https://i.pinimg.com/736x/f9/76/57/f97657453380c19803c6b922502b253a.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        }
+
+    .formm{background-color: rgb(255, 255, 255);
+    padding: 30px;
+    margin: 50px;
+    border-radius: 30px;}
+
+    #message{background-color: white;
+            text-align: center;
+            padding: 20px;
+            margin: 50px;
+            border-radius: 30px;}
+
+    img{display: block;
+  margin-left: auto;
+  margin-right: auto;}
+
+</style>
+
+</head>
+<body>
+    
+   <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q4 Seatwork</title>
+</head>
+<body>
+
+<div class="form">
+
+<h1>Log In your account in Adopt Me!</h1>
+
+<p>Input the indicated email and password.
+</p>
+
+<label for="email">Email:</label><br>
+<input type="email" id="email" name="email" placeholder="@gmail.com">
+
+<br><br>
+
+<label for="password">Password:</label><br>
+<input type="password" id="password" name="password" placeholder="....">
+
+<br><br>
+
+<input type="checkbox" id="stay" name="stay" value="stay">
+<label for="stay">Remember me</label>
+
+<br><br>
+<button onclick="login()">Log In</button>
+
+</div>
+    
+    <script>
+
+function login(){ 
+    
+    var email = document.getElementById("email").value;
+    var password = document.getElementById("password").value;
+    var result;
+
+    if (email === "@gmail.com" && password === "....")
+    result = true;
+    else
+    result = false;
+
+    let stay= document.getElementById("stay").checked; 
+         //when checked, it reads true
+
+        switch(result) {
+            case true:
+                document.getElementById("message").innerHTML = "Succesfully logged in!";
+            break;
+
+            case false:
+                document.getElementById("message").innerHTML = "Email or password incorrect.";
+            break;
+
+ }
+
+}
+
+</script>
+
+</body>
+</html>
